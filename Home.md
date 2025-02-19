@@ -9,9 +9,7 @@ Welcome to the NetBagZ Wiki!
   <tr>
     <td>Name</td>
     <td>Shortname</td>
-    <td>D
-![Screenshot (10)(1)(1)](https://github.com/user-attachments/assets/0c8b25e0-a405-450c-bf70-03d096fe2942)
-eceased</td>
+    <td>Deceased</td>
   </tr>
   <tr>
     <td>Md. Maharab Hosen</td>
