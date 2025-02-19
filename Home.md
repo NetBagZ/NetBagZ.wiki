@@ -1,4 +1,5 @@
-Welcome to the NetBagZ!
+Welcome to the NetBagZ Wiki!
+
 **Topic:** Project Overview
 **Time Duration:** 30 min
 [Google Meet](https://meet.google.com/xur-zmea-zcg?pli=1)
@@ -8,7 +9,9 @@ Welcome to the NetBagZ!
   <tr>
     <td>Name</td>
     <td>Shortname</td>
-    <td>Role</td>
+    <td>D
+![Screenshot (10)(1)(1)](https://github.com/user-attachments/assets/0c8b25e0-a405-450c-bf70-03d096fe2942)
+eceased</td>
   </tr>
   <tr>
     <td>Md. Maharab Hosen</td>
